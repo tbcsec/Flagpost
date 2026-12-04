@@ -30,7 +30,7 @@ regex>=2026.9.29,<2027.0
 # storage/s3_storage.py and is unrelated to the retired MinIO server. Multipart
 # for uploads.
 minio>=7.2.20,<8.0
-python-multipart>=0.0.32,<0.1
+python-multipart>=0.0.34,<0.1
 
 # Certificate rendering (#219, ADR-0027): server-side Pillow compositing → PNG,
 # no headless browser. Needed by the optional `certificates` module whenever it
